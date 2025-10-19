@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+    <style>
+        *{
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family:Arial, Helvetica, sans-serif;
+        }
+        body{
+            height: 100vh;
+            width: 100%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background: #dad3f8;
+        }
+        .container{
+            max-width: 950px;
+            width: 100%;
+            background: #fff;
+            border-radius: 12px;
+            margin: 0 20px;
+            padding: 40px 50px 40px 40px;  
+            box-shadow: 0 5px 10px rgba(0,0,0,0.3);
+        }
+        .main-title{
+            font-size: 30px;
+            font-weight: 500;
+            margin-bottom: 20px;
+        }
+        .list{
+            position: relative;
+            display: flex;
+            flex-direction: column;
+            /* width: 20%; */
+        }
+        .list label{
+            height: 60px;
+            width: 20%;   
+            font-size: 22px;
+            font-weight: 500;
+            border-radius:12px ;
+            cursor: pointer;
+            /* background: red; */
+            line-height:60px ;
+            padding-left: 25px;
+            margin: 5px 0;
+            color: #333;
+            padding-left: 25px;
+            z-index: 12;
+        }
+        .indicator{
+            position:absolute;
+            height: 60px;
+            width: 100%;
+            left: 0;
+            background: #6d50e2;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container">
+        <div class="main-title">CSS Vertical Tabs</div>
+        <div class="content">
+            <div class="list">
+                <label for="" class="home">
+                    <i class="fas fa-home"></i>
+                    <span class="topic">Home</span>
+                </label>
+                <label for="" class="blog">
+                    <i class="fas fa-blog"></i>
+                    <span class="topic">Blog</span>
+                </label>
+                <label for="" class="help">
+                    <i class="fas fa-envelope"></i>
+                    <span class="topic">Help</span>
+                </label>
+                <label for="" class="code">
+                    <i class="fas fa-code"></i>
+                    <span class="topic">code</span>
+                </label>
+                <label for="" class="about">
+                    <i class="fas fa-user"></i>
+                    <span class="topic">About</span>
+                </label>
+                <div class="indicator"></div>
+            </div>
+        </div>
+    </div>
+</body>
+
+</html>
